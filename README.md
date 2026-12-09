@@ -13,9 +13,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Nullmess/Botdeck/stargazers">
-    <img src="https://img.shields.io/github/stars/Nullmess/Botdeck?style=flat&logo=github" alt="Stars">
-  </a>
   <a href="LICENSE">
     <img src="https://img.shields.io/github/license/Nullmess/Botdeck?style=flat" alt="License">
   </a>
